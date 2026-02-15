@@ -25,7 +25,7 @@ const NavigationBar = () => {
                             if (e.key === "Enter") {
                                 navigate(`/films?search=${search}`);
                             }
-                        }} onChange={(e) => setSearch(e.target.value)} placeholder='Search a movie movie...' className='text-white placeholder:text-gray-400 border border-gray-500 p-4 rounded-lg text-sm placeholder:text-sm pr-0 md:pr-4 pl-10 focus:ring-1 transition-all duration-200 ease-out focus:ring-blue-500 focus:border-blue-500 focus:outline-none' />
+                        }} onChange={(e) => setSearch(e.target.value)} placeholder='Search a movie...' className='text-white placeholder:text-gray-400 border border-gray-500 p-4 rounded-lg text-sm placeholder:text-sm pr-0 md:pr-4 pl-10 focus:ring-1 transition-all duration-200 ease-out focus:ring-blue-500 focus:border-blue-500 focus:outline-none' />
 
                         {search.length > 0 && (
                             <button onClick={() => {
