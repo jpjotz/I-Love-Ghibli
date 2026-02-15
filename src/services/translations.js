@@ -1,0 +1,22 @@
+export const titleTranslations = {
+  "Castle in the Sky": "O Castelo no Céu",
+  "Grave of the Fireflies": "O Túmulo dos Vagalumes",
+  "My Neighbor Totoro": "Meu Amigo Totoro",
+  "Kiki's Delivery Service": "O Serviço de Entregas da Kiki",
+  "Only Yesterday": "Memórias de Ontem",
+  "Porco Rosso": "Porco Rosso",
+  "Pom Poko": "Pom Poko",
+  "Whisper of the Heart": "Sussurros do Coração",
+  "Princess Mononoke": "Princesa Mononoke",
+  "My Neighbors the Yamadas": "Meus Vizinhos, os Yamadas",
+  "Spirited Away": "A Viagem de Chihiro",
+  "The Cat Returns": "O Reino dos Gatos",
+  "Howl's Moving Castle": "O Castelo Animado",
+  "Tales from Earthsea": "Contos de Terramar",
+  "Ponyo": "Ponyo",
+  "Arrietty": "O Mundo dos Pequeninos",
+  "From Up on Poppy Hill": "Da Colina Kokuriko",
+  "The Wind Rises": "Vidas ao Vento",
+  "The Tale of the Princess Kaguya": "O Conto da Princesa Kaguya",
+  "When Marnie Was There": "As Memórias de Marnie"
+};
