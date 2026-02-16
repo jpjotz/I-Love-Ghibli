@@ -1,4 +1,4 @@
-import { BrowserRouter, Link, Routes, Route } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
 import '../src/index.css'
 import NavigationBar from './components/NavigationBar'
 import Home from './pages/Home'
@@ -9,7 +9,7 @@ import Footer from './components/Footer'
 
 const App = () => {
   return (
-    <BrowserRouter>
+    <>
       <NavigationBar />
       <Routes>
         <Route path='/' element={<Home />} />
@@ -18,7 +18,7 @@ const App = () => {
         <Route path='/films/:id' element={<FilmDetails />} />
       </Routes>
       <Footer />
-    </BrowserRouter>
+      </>
   );
 }
 
