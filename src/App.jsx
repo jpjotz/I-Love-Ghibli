@@ -6,6 +6,7 @@ import Films from './pages/Films'
 import About from './pages/About'
 import FilmDetails from './pages/FilmDetails'
 import Footer from './components/Footer'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 
 const App = () => {
   return (
@@ -18,6 +19,7 @@ const App = () => {
         <Route path='/films/:id' element={<FilmDetails />} />
       </Routes>
       <Footer />
+      <SpeedInsights />
     </BrowserRouter>
   );
 }
